@@ -1,0 +1,114 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Trebuchet MS", sans-serif;
+  }
+  
+  body {
+    background: #f8f9fa;
+    color: #333;
+  }
+  
+  /* Navbar */
+  header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #eaf3f5;
+    padding: 15px 30px;
+    border-bottom: 2px solid #ccc;
+  }
+  
+  .logo {
+    font-size: 22px;
+    font-weight: bold;
+  }
+  
+  .logo .tech {
+    color: #009688;
+  }
+  
+  .logo .man {
+    color: #333;
+  }
+  
+  nav {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+  }
+  
+  nav a {
+    text-decoration: none;
+    color: #009688;
+    font-weight: bold;
+  }
+  
+  .logout {
+    background: none;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+  }
+  
+  /* Cards */
+  main {
+    padding: 20px 40px;
+  }
+  
+  .equip-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    border: 1px solid #ddd;
+    background: #fff;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 6px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+  }
+  
+  .equip-card img {
+    width: 200px;
+    height: auto;
+    border: 1px solid #ccc;
+  }
+  
+  .equip-info {
+    flex: 1;
+  }
+  
+  .equip-info h2 {
+    font-size: 18px;
+    margin-bottom: 10px;
+    font-style: italic;
+    color: #555;
+  }
+  
+  .equip-info p {
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 15px;
+  }
+  
+  .actions {
+    display: flex;
+    gap: 10px;
+  }
+  
+  .actions button {
+    background: none;
+    border: none;
+    font-size: 18px;
+    cursor: pointer;
+    transition: transform 0.2s;
+  }
+  
+  .actions button:hover {
+    transform: scale(1.2);
+  }
+  
+  
+  
